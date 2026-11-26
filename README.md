@@ -1,6 +1,6 @@
 ï»¿# trio-skills
 
-[![trio-skills](guia/assets/banner.jpg)](https://inematds.github.io/trio-skills/guia/)
+[![trio-skills](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -16,7 +16,7 @@ Os trêÂªs pacotes de skills de engenharia mais usados com agentes de IA, **
 | skills | Matt Pocock | 38 | alinhar antes de construir (grill-me, to-spec, tdd, diagnosing-bugs) | `pacotes/pocock-skills` |
 | pstack | Lauren Tan (poteto) | 34 (20 de princêÂ­pio) | provar que funciona; plugin do Cursor com o roteador poteto-mode | `pacotes/pstack` |
 
-Guia completo (PT/EN/ES): **https://inematds.github.io/trio-skills/guia/**
+Guia completo (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê¢âÂ¶ê¯Â¸Â **VêÂ­deo têÂ©cnico (passo a passo, 4 min 36):** https://www.youtube.com/watch?v=QiKrfsTcRi0
 
@@ -32,7 +32,7 @@ Instalar os trêÂªs inteiros em todo projeto êÂ© o erro mais comum: ski
 ## Uso rêÂ¡pido
 
 ```bash
-git clone https://github.com/inematds/trio-skills && cd trio-skills
+git clone https://github.com/linnoff88-dev/trio-skills && cd trio-skills
 
 python3 scripts/catalogo.py                    # gera catalogo/CATALOGO.md e catalogo.json
 python3 scripts/conflitos.py --instaladas      # nomes repetidos: pacotes êâ sua mêÂ¡quina
@@ -83,9 +83,9 @@ bash tests/run.sh                 # 18 verificaêÂ§êÂµes: pacotes, cat�
 
 O conteêÂºdo de `pacotes/` êÂ© dos autores originais, sob licenêÂ§a MIT, mantida em cada pasta (`LICENSE`):
 [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) êÂ· [mattpocock/skills](https://github.com/mattpocock/skills) êÂ· [poteto/plugins (pstack)](https://github.com/poteto/plugins/tree/main/pstack).
-Scripts, catêÂ¡logo, perfis e guia deste repositêÂ³rio: MIT, INEMA.CLUB.
+Scripts, catêÂ¡logo, perfis e guia deste repositêÂ³rio: MIT, ARCKHÉ AI.
 
-Cursos gratuitos de IA: **https://inema.club**
+Cursos gratuitos de IA: **https://ARCKHÉ AI**
 
 ---
 

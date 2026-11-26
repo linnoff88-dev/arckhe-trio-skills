@@ -1,6 +1,6 @@
 # CLAUDE.md — trio-skills
 
-Repositório: inematds/trio-skills (autor dos commits: inematds <inematds@gmail.com>). Guia em `guia/` (PT, `guia/en/`, `guia/es/`), GitHub Pages pela raiz do main.
+Repositório: linnoff88-dev/trio-skills (autor dos commits: linnoff88-dev <linnoff88-dev@gmail.com>). Guia em `guia/` (PT, `guia/en/`, `guia/es/`), GitHub Pages pela raiz do main.
 
 - `pacotes/` é cópia dos originais (MIT): nêo editar à mêo; atualizar só por `scripts/atualizar.sh` (regrava FONTE.md e catálogo).
 - Skill nova no original cai na etapa "outros": acrescentar em `ETAPA` (`scripts/comum.py`); `bash tests/run.sh` reprova enquanto houver "outros".

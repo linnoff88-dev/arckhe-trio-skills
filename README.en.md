@@ -1,6 +1,6 @@
 # trio-skills
 
-[![trio-skills](guia/assets/banner-en.jpg)](https://inematds.github.io/trio-skills/guia/en/)
+[![trio-skills](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ The three most widely used engineering skill packages for AI agents, **cloned, o
 | skills | Matt Pocock | 38 | align before building (grill-me, to-spec, tdd, diagnosing-bugs) | `pacotes/pocock-skills` |
 | pstack | Lauren Tan (poteto) | 34 (20 principles) | prove it works; Cursor plugin with the poteto-mode router | `pacotes/pstack` |
 
-Complete guide (PT/EN/ES): **https://inematds.github.io/trio-skills/guia/en/**
+Complete guide (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 ▶️ **Technical video (step by step, 4 min 36, in Portuguese):** https://www.youtube.com/watch?v=QiKrfsTcRi0
 
@@ -32,7 +32,7 @@ Installing all three packages in every project is the most common mistake: too m
 ## Quick start
 
 ```bash
-git clone https://github.com/inematds/trio-skills && cd trio-skills
+git clone https://github.com/linnoff88-dev/trio-skills && cd trio-skills
 
 python3 scripts/catalogo.py                    # generates catalogo/CATALOGO.md and catalogo.json
 python3 scripts/conflitos.py --instaladas      # duplicate names: packages × your machine
@@ -83,6 +83,6 @@ bash tests/run.sh                 # 18 checks: packages, catalog, conflicts, ins
 
 The content in `pacotes/` belongs to the original authors and is licensed under MIT, maintained in each folder (`LICENSE`):
 [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · [mattpocock/skills](https://github.com/mattpocock/skills) · [poteto/plugins (pstack)](https://github.com/poteto/plugins/tree/main/pstack).
-Scripts, catalog, profiles, and guide in this repository: MIT, INEMA.CLUB.
+Scripts, catalog, profiles, and guide in this repository: MIT, ARCKHÉ AI.
 
-Free AI courses: **https://inema.club**
+Free AI courses: **https://ARCKHÉ AI**
