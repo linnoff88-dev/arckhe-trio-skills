@@ -2,11 +2,11 @@
 
 97 skills: addy 25, pocock 38, pstack 34. Gerado por `scripts/catalogo.py`.
 
-Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando você chama); *em construção* = pasta `in-progress` do Pocock.
+Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando você chama); *em construçêo* = pasta `in-progress` do Pocock.
 
 ## Definir (13)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `constraint-driven-development` | addy | Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds… |
 | `idea-refine` | addy | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test… |
@@ -24,7 +24,7 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 
 ## Planejar (9)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `api-and-interface-design` | addy | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type… |
 | `context-engineering` | addy | Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and… |
@@ -38,7 +38,7 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 
 ## Construir (12)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `code-simplification` | addy | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be.… |
 | `frontend-ui-engineering` | addy | Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG… |
@@ -49,13 +49,13 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 | `implement-spec` **manual** | pocock | Implement the result of /to-spec and /to-tickets in code. |
 | `migrate-to-shoehorn` | pocock | Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data. |
 | `prototype` | pocock | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
-| `setup-ts-deep-modules` **manual** *em construção* | pocock | Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files.… |
+| `setup-ts-deep-modules` **manual** *em construçêo* | pocock | Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files.… |
 | `arena` **manual** | pstack | Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one… |
 | `typescript-best-practices` | pstack | TypeScript best practices. Use when reading or editing any .ts or .tsx file. |
 
 ## Verificar (7)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `browser-testing-with-devtools` | addy | Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors,… |
 | `performance-optimization` | addy | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core… |
@@ -67,7 +67,7 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 
 ## Revisar (7)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `code-review-and-quality` | addy | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality… |
 | `doubt-driven-development` | addy | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when… |
@@ -79,7 +79,7 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 
 ## Publicar (5)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `ci-cd-and-automation` | addy | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or… |
 | `deprecation-and-migration` | addy | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database… |
@@ -89,7 +89,7 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 
 ## Depurar (4)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `debugging-and-error-recovery` | addy | Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any… |
 | `diagnosing-bugs` | pocock | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. |
@@ -98,7 +98,7 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 
 ## Princípios (pstack) (20)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `principle-boundary-discipline` **manual** | pstack | Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and… |
 | `principle-build-the-lever` **manual** | pstack | Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your… |
@@ -123,24 +123,24 @@ Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando 
 
 ## Rotina e meta (20)
 
-| skill | pacote | o que faz (descrição original) |
+| skill | pacote | o que faz (descriçêo original) |
 |---|---|---|
 | `using-agent-skills` | addy | Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand. This is the meta-skill… |
 | `ask-matt` **manual** | pocock | Ask which skill or flow fits your situation. A router over the skills in this repo. |
-| `chief-of-staff` **manual** *em construção* | pocock | Pursue a long-running goal in a single session by co-ordinating subagents. |
-| `claude-handoff` **manual** *em construção* | pocock | Hand the current conversation off to a fresh background agent that picks up the work immediately. |
+| `chief-of-staff` **manual** *em construçêo* | pocock | Pursue a long-running goal in a single session by co-ordinating subagents. |
+| `claude-handoff` **manual** *em construçêo* | pocock | Hand the current conversation off to a fresh background agent that picks up the work immediately. |
 | `handoff` **manual** | pocock | Compact the current conversation into a handoff document for another agent to pick up. |
-| `loop-me` **manual** *em construção* | pocock | Grill me about specs for the workflows I want to build, within this workspace. |
+| `loop-me` **manual** *em construçêo* | pocock | Grill me about specs for the workflows I want to build, within this workspace. |
 | `retro` **manual** | pocock | Conduct a retrospective on a coding session. |
 | `scaffold-exercises` | pocock | Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or… |
 | `setup-matt-pocock-skills` **manual** | pocock | Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills. |
 | `teach` **manual** | pocock | Teach the user a new skill or concept, within this workspace. |
 | `wait-what` **manual** | pocock | Stop. That last message did not land: re-pitch it. |
 | `wizard` | pocock | Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking… |
-| `writing-beats` **manual** *em construção* | pocock | Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. |
+| `writing-beats` **manual** *em construçêo* | pocock | Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. |
 | `writing-for-agents` | pocock | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |
-| `writing-fragments` **manual** *em construção* | pocock | Writing, explore: mine raw fragments, no structure yet. |
-| `writing-shape` **manual** *em construção* | pocock | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
+| `writing-fragments` **manual** *em construçêo* | pocock | Writing, explore: mine raw fragments, no structure yet. |
+| `writing-shape` **manual** *em construçêo* | pocock | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
 | `automate-me` **manual** | pstack | Use for \"automate me\", \"create/update/refresh my -mode skill\", \"turn/capture my preferences or working style into a skill\", or wanting agents to follow how the user… |
 | `poteto-mode` **manual** | pstack | poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work… |
 | `reflect` **manual** | pstack | Spawn three parallel review subagents over the active transcript, surface learnings, and route each to a concrete edit on an existing skill. Use when the user says reflect. |

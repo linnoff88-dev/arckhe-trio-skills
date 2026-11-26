@@ -18,14 +18,14 @@ def main():
     L = ["# Catálogo das skills", "",
          f"{len(S)} skills: " + ", ".join(f"{k} {v}" for k, v in por_pacote.items()) + ". Gerado por `scripts/catalogo.py`.", "",
          "Legenda: **manual** = `disable-model-invocation: true` (o agente só usa quando você chama); "
-         "*em construção* = pasta `in-progress` do Pocock.", ""]
+         "*em construçêo* = pasta `in-progress` do Pocock.", ""]
     for e in ETAPAS:
         grupo = [s for s in S if s["etapa"] == e]
         if not grupo:
             continue
-        L += [f"## {NOME_ETAPA[e]} ({len(grupo)})", "", "| skill | pacote | o que faz (descrição original) |", "|---|---|---|"]
+        L += [f"## {NOME_ETAPA[e]} ({len(grupo)})", "", "| skill | pacote | o que faz (descriçêo original) |", "|---|---|---|"]
         for s in sorted(grupo, key=lambda x: (x["pacote"], x["nome"])):
-            marca = (" **manual**" if s["so_manual"] else "") + (" *em construção*" if s["em_construcao"] else "")
+            marca = (" **manual**" if s["so_manual"] else "") + (" *em construçêo*" if s["em_construcao"] else "")
             desc = s["descricao"].replace("|", "\\|")
             if len(desc) > 180:
                 desc = desc[:177].rsplit(" ", 1)[0] + "…"

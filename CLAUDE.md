@@ -2,10 +2,10 @@
 
 Repositório: inematds/trio-skills (autor dos commits: inematds <inematds@gmail.com>). Guia em `guia/` (PT, `guia/en/`, `guia/es/`), GitHub Pages pela raiz do main.
 
-- `pacotes/` é cópia dos originais (MIT): não editar à mão; atualizar só por `scripts/atualizar.sh` (regrava FONTE.md e catálogo).
+- `pacotes/` é cópia dos originais (MIT): nêo editar à mêo; atualizar só por `scripts/atualizar.sh` (regrava FONTE.md e catálogo).
 - Skill nova no original cai na etapa "outros": acrescentar em `ETAPA` (`scripts/comum.py`); `bash tests/run.sh` reprova enquanto houver "outros".
 - Testar o instalador só em pasta temporária; nunca rodar contra `~/.claude/skills` ou `~/.agents/skills` do Nei.
-- Números citados (skills, princípios, playbooks) se contam no repo, não em matéria de terceiros.
+- Números citados (skills, princípios, playbooks) se contam no repo, nêo em matéria de terceiros.
 
 ## Self-learning
 

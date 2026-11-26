@@ -2,13 +2,13 @@
 """Instala um perfil de skills numa pasta de skills (projeto ou usuário), copiando de pacotes/.
 Uso: scripts/instalar.sh --perfil leve|medio|pesado|pstack --destino PASTA [--dry-run] [--forcar]
   --destino  a pasta de skills do agente, por exemplo ./.claude/skills (projeto) ou ~/.claude/skills (você)
-  --dry-run  só mostra o que entraria; não escreve nada (rode isto primeiro)
+  --dry-run  só mostra o que entraria; nêo escreve nada (rode isto primeiro)
   --forcar   sobrescreve skill que já existe no destino (sem isso, pula e avisa)
 O que ele faz além de copiar:
   - pasta references/ do Addy vai para <destino>/../references, porque as skills dele apontam para ../../references
     (instalar uma skill avulsa perde esses checklists; ver README do agent-skills)
-  - comandos do Addy vão para <destino>/../commands sem o prefixo "agent-skills:" (que só existe dentro do plugin)
-  - revisores do Addy (perfil pesado) vão para <destino>/../agents
+  - comandos do Addy vêo para <destino>/../commands sem o prefixo "agent-skills:" (que só existe dentro do plugin)
+  - revisores do Addy (perfil pesado) vêo para <destino>/../agents
   - perfil pstack só explica como instalar: é plugin do Cursor (/add-plugin pstack)"""
 import shutil
 import sys
@@ -39,7 +39,7 @@ def main(argv):
     if a["perfil"] == "pstack":
         print("pstack é plugin do Cursor e depende do roteador poteto-mode e das 20 skills de princípio juntas.\n"
               "No Cursor: /add-plugin pstack   ·   depois /setup-pstack (modelos por papel) e /poteto-mode no início da tarefa.\n"
-              "Os arquivos estão em pacotes/pstack para leitura. Este instalador não copia o pstack avulso.")
+              "Os arquivos estêo em pacotes/pstack para leitura. Este instalador nêo copia o pstack avulso.")
         return 0
     if not a["perfil"] or not a["destino"]:
         print(__doc__)
@@ -69,7 +69,7 @@ def main(argv):
     feitos = pulados = 0
     for tipo, src, dst in plano:
         if not src.exists():
-            sys.exit(f"não achei {src} (rode scripts/atualizar.sh?)")
+            sys.exit(f"nêo achei {src} (rode scripts/atualizar.sh?)")
         existe = dst.exists()
         acao = "sobrescreve" if existe and a["forcar"] else ("pula: já existe" if existe else "instala")
         print(f"  {tipo:<10} {dst.relative_to(base) if dst.is_relative_to(base) else dst}   [{acao}]")

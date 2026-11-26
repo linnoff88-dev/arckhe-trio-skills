@@ -9,7 +9,7 @@ PACOTES = {  # pasta em pacotes/ → (nome curto, autor, como instalar no origin
 }
 ETAPAS = ["definir", "planejar", "construir", "verificar", "revisar", "publicar", "depurar", "principios", "rotina", "outros"]
 
-# etapa de cada skill (nome da pasta). O que não estiver aqui cai em "outros" (pacote atualizado com skill nova).
+# etapa de cada skill (nome da pasta). O que nêo estiver aqui cai em "outros" (pacote atualizado com skill nova).
 ETAPA = {
     # Addy
     "idea-refine": "definir", "interview-me": "definir", "spec-driven-development": "definir", "constraint-driven-development": "definir",

@@ -142,7 +142,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O trio-skills junta num só lugar os três pacotes de skills mais usados para agentes de programação: o do Addy Osmani, o do Matt Pocock e o pstack da Lauren Tan. Uma skill é um arquivo de instruções que ensina o agente (Claude Code, Codex, Cursor) a trabalhar de um jeito. O projeto serve para quem programa com agentes e quer usar essas skills sem instalar tudo de uma vez. Ele cataloga as 97 skills por etapa do trabalho, mostra quais têm o mesmo nome e instala um perfil leve, médio ou pesado. Para usar, basta Git e Python 3.</p>
+  <p>O trio-skills junta num só lugar os três pacotes de skills mais usados para agentes de programaçêo: o do Addy Osmani, o do Matt Pocock e o pstack da Lauren Tan. Uma skill é um arquivo de instruções que ensina o agente (Claude Code, Codex, Cursor) a trabalhar de um jeito. O projeto serve para quem programa com agentes e quer usar essas skills sem instalar tudo de uma vez. Ele cataloga as 97 skills por etapa do trabalho, mostra quais têm o mesmo nome e instala um perfil leve, médio ou pesado. Para usar, basta Git e Python 3.</p>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -170,7 +170,7 @@
   <h2>Como uma skill funciona por dentro</h2>
   <p class="sub">Uma skill é uma pasta com um arquivo <code>SKILL.md</code>. O cabeçalho decide quando ela entra.</p>
   <div class="grid g3">
-    <div class="card"><h3>📇 name + description</h3><p>É tudo o que o agente lê de cada skill instalada. A descrição é o gatilho: “Use when…”. O corpo só carrega quando a skill é acionada.</p></div>
+    <div class="card"><h3>📇 name + description</h3><p>É tudo o que o agente lê de cada skill instalada. A descriçêo é o gatilho: “Use when…”. O corpo só carrega quando a skill é acionada.</p></div>
     <div class="card"><h3>🔒 disable-model-invocation</h3><p>Com <code>true</code>, a skill só roda quando você chama. O agente nunca aciona sozinho. O grill-me e o poteto-mode usam essa trava.</p></div>
     <div class="card"><h3>🔗 Skill chama skill</h3><p>O corpo do grill-me tem uma linha: chamar a skill <code>grilling</code>. Por isso o perfil leve instala as duas.</p></div>
   </div>
@@ -186,14 +186,14 @@ Call the Skill tool with "grilling".</pre>
 <section id="pacotes"><div class="wrap">
   <span class="chip">Os 3 pacotes</span>
   <h2>O que tem em cada pasta e como cada um se instala no original</h2>
-  <p class="sub">Tudo copiado sem alteração, com a licença MIT e o commit de origem em <code>pacotes/*/FONTE.md</code>.</p>
+  <p class="sub">Tudo copiado sem alteraçêo, com a licença MIT e o commit de origem em <code>pacotes/*/FONTE.md</code>.</p>
   <div class="grid g3">
     <div class="card"><h3>📦 Addy Osmani</h3><p><code>skills/</code> 25 · <code>commands/</code> 9 (spec, planning, build, test, review, ship…) · <code>agents/</code> 4 revisores · <code>references/</code> checklists compartilhados.</p>
 <pre><span class="k">npx skills add addyosmani/agent-skills</span>
 <span class="c"># ou, no Claude Code:</span>
 <span class="k">/plugin marketplace add addyosmani/agent-skills</span>
 <span class="k">/plugin install agent-skills@addy-agent-skills</span></pre></div>
-    <div class="card"><h3>📦 Matt Pocock</h3><p>38 skills em <code>engineering/</code>, <code>productivity/</code>, <code>misc/</code> e <code>in-progress/</code> (em construção). Plugin que se atualiza sozinho ou cópia pelo skills.sh. Nunca os dois: cada skill fica duplicada.</p>
+    <div class="card"><h3>📦 Matt Pocock</h3><p>38 skills em <code>engineering/</code>, <code>productivity/</code>, <code>misc/</code> e <code>in-progress/</code> (em construçêo). Plugin que se atualiza sozinho ou cópia pelo skills.sh. Nunca os dois: cada skill fica duplicada.</p>
 <pre><span class="k">claude plugin install mattpocock-skills@claude-plugins-official</span></pre></div>
     <div class="card"><h3>📦 pstack</h3><p>Plugin do Cursor. <code>/poteto-mode</code> lê o pedido e escolhe o roteiro; <code>/setup-pstack</code> define qual modelo faz cada papel. Fora do Cursor, só por adaptações da comunidade.</p>
 <pre><span class="k">/add-plugin pstack</span>   <span class="c"># no Cursor</span></pre></div>
@@ -207,16 +207,16 @@ Call the Skill tool with "grilling".</pre>
     <span>suíte + build</span><span class="arr">→</span>
     <span>commit</span>
   </div>
-  <p class="sub" style="margin-top:14px">O <code>/build auto</code> faz todas as tarefas em sequência, mas só aceita o <code>SPEC.md</code> na raiz, em <code>docs/</code> ou em <code>spec/</code>. Sem ele, para e manda rodar <code>/spec</code>: não inventa requisito.</p>
+  <p class="sub" style="margin-top:14px">O <code>/build auto</code> faz todas as tarefas em sequência, mas só aceita o <code>SPEC.md</code> na raiz, em <code>docs/</code> ou em <code>spec/</code>. Sem ele, para e manda rodar <code>/spec</code>: nêo inventa requisito.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que você precisa</h2>
-  <p class="sub">Nada além do básico. Os scripts não usam biblioteca externa.</p>
+  <p class="sub">Nada além do básico. Os scripts nêo usam biblioteca externa.</p>
   <div class="grid g3">
     <div class="card"><h3>Git</h3><p>Para clonar o projeto (e para o <code>atualizar.sh</code> buscar os originais).</p><pre><span class="k">git --version</span></pre></div>
-    <div class="card"><h3>Python 3</h3><p>Catálogo, conflitos e instalador são Python puro.</p><pre><span class="k">python3 --version</span></pre></div>
+    <div class="card"><h3>Python 3</h3><p>Catálogo, conflitos e instalador sêo Python puro.</p><pre><span class="k">python3 --version</span></pre></div>
     <div class="card"><h3>Um agente</h3><p>Claude Code, Codex ou outro que leia skills numa pasta (<code>.claude/skills</code>, <code>~/.agents/skills</code>…).</p><pre><span class="k">claude --version</span></pre></div>
   </div>
 </div></section>
@@ -228,7 +228,7 @@ Call the Skill tool with "grilling".</pre>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Clone o projeto</h3>
-    <p>Os três pacotes já vêm dentro de <code>pacotes/</code>, com a versão fixa e a licença.</p>
+    <p>Os três pacotes já vêm dentro de <code>pacotes/</code>, com a versêo fixa e a licença.</p>
 <pre><span class="k">git clone https://github.com/inematds/trio-skills && cd trio-skills</span>
 <span class="k">cat pacotes/*/FONTE.md</span>   <span class="c"># origem, commit e licença de cada um</span></pre>
   </div></div>
@@ -242,21 +242,21 @@ Call the Skill tool with "grilling".</pre>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Veja os conflitos de nome</h3>
-    <p>Mesmo nome em duas skills: o agente usa uma e você não sabe qual. Com <code>--instaladas</code>, ele compara também com as suas pastas de skills e com os plugins instalados no Claude Code.</p>
+    <p>Mesmo nome em duas skills: o agente usa uma e você nêo sabe qual. Com <code>--instaladas</code>, ele compara também com as suas pastas de skills e com os plugins instalados no Claude Code.</p>
 <pre><span class="k">python3 scripts/conflitos.py</span>               <span class="c"># entre os 3 pacotes: tdd (pocock × pstack)</span>
 <span class="k">python3 scripts/conflitos.py --instaladas</span>   <span class="c"># pacotes × sua máquina</span></pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>Escolha o perfil pelo risco</h3>
-    <p><strong>leve</strong> (ajuste, tela, protótipo): grill-me + grilling + tdd. <strong>medio</strong> (recurso novo): + spec, planejamento, implementação incremental, TDD e revisão do Addy, com os comandos /spec /plan /build /review. <strong>pesado</strong> (produção, segurança, irreversível): as 25 do Addy, 9 comandos e 4 revisores. A lista de cada um está em <code>perfis/</code>.</p>
+    <p><strong>leve</strong> (ajuste, tela, protótipo): grill-me + grilling + tdd. <strong>medio</strong> (recurso novo): + spec, planejamento, implementaçêo incremental, TDD e revisêo do Addy, com os comandos /spec /plan /build /review. <strong>pesado</strong> (produçêo, segurança, irreversível): as 25 do Addy, 9 comandos e 4 revisores. A lista de cada um está em <code>perfis/</code>.</p>
 <pre><span class="k">cat perfis/medio.txt</span></pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
     <h3>Simule e instale</h3>
-    <p><code>--destino</code> é a pasta de skills do agente: <code>./.claude/skills</code> vale só para o projeto; <code>~/.claude/skills</code>, para todos. O instalador não sobrescreve o que você já tem (só com <code>--forcar</code>).</p>
-<pre><span class="k">scripts/instalar.sh --perfil medio --destino ./.claude/skills --dry-run</span>   <span class="c"># mostra o plano, não escreve</span>
+    <p><code>--destino</code> é a pasta de skills do agente: <code>./.claude/skills</code> vale só para o projeto; <code>~/.claude/skills</code>, para todos. O instalador nêo sobrescreve o que você já tem (só com <code>--forcar</code>).</p>
+<pre><span class="k">scripts/instalar.sh --perfil medio --destino ./.claude/skills --dry-run</span>   <span class="c"># mostra o plano, nêo escreve</span>
 <span class="k">scripts/instalar.sh --perfil medio --destino ./.claude/skills</span>
 <span class="c"># instalados 12, pulados 0. Reinicie o agente para ele ler as skills novas.</span></pre>
   </div></div>
@@ -264,7 +264,7 @@ Call the Skill tool with "grilling".</pre>
   <div class="step"><div class="b">6</div><div>
     <h3>Mantenha atualizado e testado</h3>
     <p>O <code>atualizar.sh</code> copia de novo dos originais (sem <code>.git</code> e <code>.github</code>) e regrava o catálogo. Os testes rodam numa pasta temporária.</p>
-<pre><span class="k">scripts/atualizar.sh --conferir</span>   <span class="c"># há versão nova nos originais?</span>
+<pre><span class="k">scripts/atualizar.sh --conferir</span>   <span class="c"># há versêo nova nos originais?</span>
 <span class="k">scripts/atualizar.sh</span>
 <span class="k">bash tests/run.sh</span>                 <span class="c"># 18 verificações → OK</span></pre>
   </div></div>
@@ -273,7 +273,7 @@ Call the Skill tool with "grilling".</pre>
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplos</span>
   <h2>O que o instalador resolve</h2>
-  <p class="sub">Três detalhes que quebram quem instala na mão.</p>
+  <p class="sub">Três detalhes que quebram quem instala na mêo.</p>
   <div class="grid g3">
     <div class="card"><h3>📎 Checklists do Addy</h3><p>As skills dele apontam para <code>../../references/</code>. Instalar uma skill avulsa perde essa pasta (o README dele avisa). Aqui ela vai para <code>&lt;destino&gt;/../references</code> e o caminho resolve.</p></div>
     <div class="card"><h3>✂️ Comandos fora do plugin</h3><p>Os comandos do Addy chamam <code>agent-skills:&lt;skill&gt;</code>, nome que só existe dentro do plugin. Copiados como arquivos soltos, o prefixo sai.</p></div>

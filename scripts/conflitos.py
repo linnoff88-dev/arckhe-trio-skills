@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Mostra skills com o mesmo nome: entre os 3 pacotes e, com --instaladas, contra o que já está na sua máquina.
-Mesmo nome = o agente escolhe uma e você não sabe qual.
+Mesmo nome = o agente escolhe uma e você nêo sabe qual.
 Uso: python3 scripts/conflitos.py [--instaladas] [--pasta DIR ...]
   --instaladas  varre ~/.claude/skills, ~/.agents/skills, ~/.codex/skills, ./.claude/skills e os plugins
                 instalados no Claude Code (~/.claude/plugins/installed_plugins.json)
   --pasta DIR   varre outra pasta (pode repetir)
-  --todas       mostra também repetições que não envolvem os 3 pacotes
-Sempre sai com código 0: é um relatório, não um bloqueio."""
+  --todas       mostra também repetições que nêo envolvem os 3 pacotes
+Sempre sai com código 0: é um relatório, nêo um bloqueio."""
 import json
 import sys
 from collections import defaultdict

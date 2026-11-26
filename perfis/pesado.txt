@@ -1,4 +1,4 @@
-# perfil pesado — produção, segurança, irreversível: o ciclo completo do Addy + entrevista do Pocock
+# perfil pesado — produçêo, segurança, irreversível: o ciclo completo do Addy + entrevista do Pocock
 pocock/skills/productivity/grill-me
 pocock/skills/productivity/grilling
 addy/skills/api-and-interface-design

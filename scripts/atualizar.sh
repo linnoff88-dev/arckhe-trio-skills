@@ -15,12 +15,12 @@ for linha in "${LISTA[@]}"; do
   novo=$(git -C "$TMP/$pasta" rev-parse HEAD); data=$(git -C "$TMP/$pasta" log -1 --format=%cs)
   atual=$(grep -o 'Commit: [0-9a-f]*' "$RAIZ/pacotes/$pasta/FONTE.md" 2>/dev/null | cut -d' ' -f2 || true)
   if [ "${1:-}" = "--conferir" ]; then
-    [ "$novo" = "$atual" ] && echo "$pasta: em dia (${novo:0:7})" || echo "$pasta: há versão nova ${atual:0:7} → ${novo:0:7} ($data)"
+    [ "$novo" = "$atual" ] && echo "$pasta: em dia (${novo:0:7})" || echo "$pasta: há versêo nova ${atual:0:7} → ${novo:0:7} ($data)"
     continue
   fi
   rsync -a --delete --exclude .git --exclude .github "$TMP/$pasta/$sub/" "$RAIZ/pacotes/$pasta/"
   extra=""; [ "$sub" != "." ] && extra="- Só a pasta $sub/ do repositório $repo."
-  printf '# Fonte\n\n- Origem: https://github.com/%s%s\n- Commit: %s (%s)\n- Licença: MIT (arquivo LICENSE nesta pasta, mantido sem alteração)\n- Copiado em: %s por scripts/atualizar.sh, sem .git e .github do original\n%s\n' \
+  printf '# Fonte\n\n- Origem: https://github.com/%s%s\n- Commit: %s (%s)\n- Licença: MIT (arquivo LICENSE nesta pasta, mantido sem alteraçêo)\n- Copiado em: %s por scripts/atualizar.sh, sem .git e .github do original\n%s\n' \
     "$repo" "$([ "$sub" != "." ] && echo "/tree/main/$sub")" "$novo" "$data" "$(date +%F)" "$extra" > "$RAIZ/pacotes/$pasta/FONTE.md"
   echo "$pasta: ${atual:0:7} → ${novo:0:7} ($data)"
 done
