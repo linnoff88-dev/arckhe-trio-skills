@@ -1,6 +1,6 @@
 # trio-skills
 
-[![trio-skills](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![trio-skills](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-trio-skills/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ The three most widely used engineering skill packages for AI agents, **cloned, o
 | skills | Matt Pocock | 38 | align before building (grill-me, to-spec, tdd, diagnosing-bugs) | `pacotes/pocock-skills` |
 | pstack | Lauren Tan (poteto) | 34 (20 principles) | prove it works; Cursor plugin with the poteto-mode router | `pacotes/pstack` |
 
-Complete guide (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-trio-skills/guia/en/**
 
 ▶️ **Technical video (step by step, 4 min 36, in Portuguese):** https://www.youtube.com/watch?v=QiKrfsTcRi0
 
@@ -32,7 +32,7 @@ Installing all three packages in every project is the most common mistake: too m
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/trio-skills && cd trio-skills
+git clone https://github.com/linnoff88-dev/arckhe-trio-skills && cd trio-skills
 
 python3 scripts/catalogo.py                    # generates catalogo/CATALOGO.md and catalogo.json
 python3 scripts/conflitos.py --instaladas      # duplicate names: packages × your machine

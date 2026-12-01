@@ -1,6 +1,6 @@
 # trio-skills
 
-[![trio-skills](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![trio-skills](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-trio-skills/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Los tres paquetes de skills de ingeniería más usados con agentes de IA, **clon
 | skills | Matt Pocock | 38 | alinearse antes de construir (grill-me, to-spec, tdd, diagnosing-bugs) | `pacotes/pocock-skills` |
 | pstack | Lauren Tan (poteto) | 34 (20 de principio) | demostrar que funciona; plugin de Cursor con el enrutador poteto-mode | `pacotes/pstack` |
 
-Guía completa (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-trio-skills/guia/es/**
 
 ▶️ **Video técnico (paso a paso, 4 min 36, en portugués):** https://www.youtube.com/watch?v=QiKrfsTcRi0
 
@@ -32,7 +32,7 @@ Instalar los tres paquetes completos en cada proyecto es el error más común: d
 ## Uso rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/trio-skills && cd trio-skills
+git clone https://github.com/linnoff88-dev/arckhe-trio-skills && cd trio-skills
 
 python3 scripts/catalogo.py                    # genera catalogo/CATALOGO.md y catalogo.json
 python3 scripts/conflitos.py --instaladas      # nombres repetidos: paquetes × tu máquina
