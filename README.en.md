@@ -1,6 +1,6 @@
 # trio-skills
 
-[![trio-skills](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-trio-skills/guia/en/)
+[![trio-skills](https://linnoff88-dev.github.io/arckhe-trio-skills/guia/)](https://linnoff88-dev.github.io/arckhe-trio-skills/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
